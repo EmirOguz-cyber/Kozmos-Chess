@@ -9,7 +9,7 @@ Satranç deneyimini sade, şık ve kullanımı kolay bir arayüzle sunmayı ama�
 
 ## 🌐 Canlı Demo
 
-🔗 [KOZMOS Chess – Test Et](https://EmirOguz-cyber.github.io/Kozmos-Chess/)
+🔗 [KOZMOS Chess – Test Et](https://emiroguz-cyber.github.io/Kozmos-Chess/)
 
 ---
 
