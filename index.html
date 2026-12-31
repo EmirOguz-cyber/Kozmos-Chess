@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOZMOS Chess</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+  <div class="logo">♛ KOZMOS CHESS</div>
+  <div class="header-info">CHESS EXPERIENCE</div>
+</header>
+
+<main>
+
+<section class="game-area">
+
+  <div class="player" id="blackPlayer">
+    <div>
+      <div class="player-name">♚ Siyah Oyuncu</div>
+      <small>Oyuncu 2</small>
+    </div>
+    <span class="turn" id="blackTurn"></span>
+  </div>
+
+  <div id="board"></div>
+
+  <div class="player active" id="whitePlayer" style="margin-top:12px">
+    <div>
+      <div class="player-name">♔ Beyaz Oyuncu</div>
+      <small>Oyuncu 1</small>
+    </div>
+    <span class="turn" id="whiteTurn">SIRA SENDE</span>
+  </div>
+
+</section>
+
+<aside>
+
+  <div class="panel">
+    <h2>♟ Oyun Kontrolü</h2>
+
+    <div class="mode">
+      <button id="twoPlayer" class="chosen" onclick="setMode('two')">
+        2 Kişilik
+      </button>
+    </div>
+
+    <div class="status" id="status">
+      Beyaz oyuncunun hamlesi bekleniyor.
+    </div>
+
+    <div class="buttons">
+      <button class="primary" onclick="newGame()">
+        ↻ Yeni Oyun
+      </button>
+
+      <button class="secondary" onclick="undoMove()">
+        ↶ Geri Al
+      </button>
+
+      <button class="secondary" onclick="flipBoard()">
+        ⇅ Tahtayı Çevir
+      </button>
+
+      <button class="secondary" onclick="showMoves()">
+        ☰ Hamleler
+      </button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>♜ Hamle Geçmişi</h2>
+    <div class="history" id="history">
+      Henüz hamle yapılmadı.
+    </div>
+  </div>
+
+</aside>
+
+</main>
+
+<footer>
+  Kozmos Chess · İki Kişilik Satranç
+</footer>
+
+</body>
+</html>
+

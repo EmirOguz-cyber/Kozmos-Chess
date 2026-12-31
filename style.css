@@ -1,0 +1,270 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #111820;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  height: 75px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #18232e;
+  border-bottom: 1px solid #303d49;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #e5b85c;
+  letter-spacing: 2px;
+}
+
+.header-info {
+  color: #aab5c0;
+  font-size: 13px;
+}
+
+main {
+  max-width: 1150px;
+  margin: 45px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: minmax(280px, 600px) minmax(250px, 350px);
+  gap: 35px;
+  justify-content: center;
+  align-items: start;
+}
+
+.game-area {
+  width: 100%;
+}
+
+.player {
+  background: #202c38;
+  border: 1px solid #354453;
+  border-radius: 12px;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.player.active {
+  border: 1px solid #e5b85c;
+  background: #293440;
+}
+
+.player-name {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.player small {
+  color: #9caab7;
+  display: block;
+  margin-top: 5px;
+}
+
+.turn {
+  color: #e5b85c;
+  font-size: 12px;
+}
+
+#board {
+  width: 100%;
+  aspect-ratio: 1;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  border: 7px solid #26323d;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 15px 45px #0008;
+}
+
+.square {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  aspect-ratio: 1;
+}
+
+.light {
+  background: #e8dfc7;
+}
+
+.dark {
+  background: #77936b;
+}
+
+.square.selected {
+  background: #e7d65b !important;
+}
+
+.square.last-move {
+  background: #c7c65b;
+}
+
+.square.possible::after {
+  content: "";
+  position: absolute;
+  width: 25%;
+  height: 25%;
+  border-radius: 50%;
+  background: #18291d66;
+  z-index: 2;
+}
+
+.square.capture::after {
+  width: 85%;
+  height: 85%;
+  background: transparent;
+  border: 5px solid #18291d77;
+}
+
+.square img {
+  width: 88%;
+  height: 88%;
+  object-fit: contain;
+  z-index: 3;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 2px #0004);
+}
+
+.square:focus-visible {
+  outline: 3px solid #e5b85c;
+  outline-offset: -3px;
+}
+
+.coordinates {
+  position: absolute;
+  bottom: 2px;
+  left: 3px;
+  font-size: 10px;
+  opacity: .7;
+  pointer-events: none;
+}
+
+.panel {
+  background: #1b2732;
+  border: 1px solid #354453;
+  border-radius: 15px;
+  padding: 23px;
+  margin-bottom: 18px;
+}
+
+.panel h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #e5b85c;
+}
+
+.status {
+  padding: 15px;
+  border-radius: 9px;
+  background: #293744;
+  margin-bottom: 20px;
+  color: #e8e8e8;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+button {
+  padding: 13px 9px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .2s;
+  font-size: 13px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.primary {
+  background: #d9a94e;
+  color: #17212a;
+}
+
+.secondary {
+  background: #344453;
+  color: white;
+}
+
+.history {
+  max-height: 250px;
+  overflow-y: auto;
+  font-size: 13px;
+}
+
+.history-row {
+  display: grid;
+  grid-template-columns: 35px 1fr 1fr;
+  padding: 11px 8px;
+  border-bottom: 1px solid #354453;
+  color: #dce2e8;
+}
+
+.history-row:nth-child(odd) {
+  background: #25323e;
+}
+
+.history-number {
+  color: #e5b85c;
+}
+
+.mode {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.mode button {
+  flex: 1;
+}
+
+.mode .chosen {
+  background: #d9a94e;
+  color: #17212a;
+}
+
+footer {
+  text-align: center;
+  color: #758391;
+  padding: 25px;
+  font-size: 12px;
+}
+
+@media(max-width: 800px) {
+  main {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    margin: 25px auto;
+    gap: 20px;
+  }
+
+  header {
+    padding: 0 18px;
+  }
+}
