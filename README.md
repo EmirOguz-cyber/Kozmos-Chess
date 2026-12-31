@@ -42,13 +42,13 @@ Satranç deneyimini sade, şık ve kullanımı kolay bir arayüzle sunmayı ama�
 Projeyi bilgisayarına klonla:
 
 ```bash
-git clone REPO_URL
+git clone https://github.com/EmirOguz-cyber/Kozmos-Chess.git
 ```
 
 Proje klasörüne gir:
 
 ```bash
-cd REPO_ADI
+cd Kozmos-Chess
 ```
 
 Ardından `index.html` dosyasını tarayıcında aç.
@@ -63,6 +63,7 @@ KOZMOS-Chess/
 ├── style.css
 ├── script.js
 └── README.md
+
 ```
 
 ---
@@ -89,12 +90,16 @@ KOZMOS-Chess/
 
 ## 📜 Lisans
 
-Bu proje açık kaynak olarak paylaşılabilir. Yeniden kullanım ve dağıtım koşulları için projeye bir lisans dosyası eklenmesi önerilir.
+Bu proje **GNU General Public License v3.0 (GPL-3.0)** altında lisanslanmıştır.
+
+Bu lisans kapsamında projeyi kullanabilir, inceleyebilir, değiştirebilir ve dağıtabilirsiniz.
+
+Dağıtılan değiştirilmiş sürümlerin GPL v3 lisansının koşullarına uyması gerekir.
+
+Detaylar için [LICENSE](LICENSE) dosyasını inceleyebilirsiniz.
 
 ---
 
 <div align="center">
-
-**KOZMOS Chess** · Satranç deneyimini yeniden keşfet. ♛
 
 </div>
